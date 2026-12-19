@@ -1,0 +1,3 @@
+VPN Setup
+
+Install the organization-approved VPN client from the software portal. Sign in with your company account and complete MFA. Choose the nearest approved gateway. If connection fails, record the displayed error and contact IT. Do not install VPN software from third-party download sites.

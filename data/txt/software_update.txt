@@ -1,0 +1,3 @@
+Software Updates
+
+Apply operating system and application updates according to IT notifications. Restart when prompted within the stated maintenance window. Do not disable endpoint protection or postpone critical security updates without an approved exception.

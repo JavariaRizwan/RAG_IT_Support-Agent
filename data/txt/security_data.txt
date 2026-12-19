@@ -1,0 +1,3 @@
+Data Classification
+
+Public information may be shared externally. Internal information is for approved business use. Confidential and restricted information must only be accessed and shared with explicitly authorized recipients using approved systems. When unsure, treat information as confidential and ask the data owner.

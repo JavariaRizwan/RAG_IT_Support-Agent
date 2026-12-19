@@ -1,0 +1,3 @@
+Remote Work Technology
+
+Remote workers must use managed devices, approved VPN access, MFA, and approved storage. Public Wi-Fi should be avoided; if unavoidable, connect through the approved VPN. Report lost devices and suspected security incidents immediately.

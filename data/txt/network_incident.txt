@@ -1,0 +1,3 @@
+Network Outage Reporting
+
+Report suspected network outages through the service portal or the service desk phone line. Include affected building or floor, wired or wireless connection, start time, and business impact. The network team posts updates on the service status page.

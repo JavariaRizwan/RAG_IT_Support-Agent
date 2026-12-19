@@ -1,0 +1,3 @@
+Access Requests
+
+Employees request access through the IT service portal. The request must identify the business application, required role, business justification, and manager approver. Access is granted only after approval by the application owner. Emergency access must be documented and reviewed on the next business day.

@@ -1,0 +1,3 @@
+Device Backup
+
+Store business files in the organization-approved cloud or network storage location so they are included in managed backup. Local desktop files may not be backed up. Confirm synchronization status before replacing or returning a device.

@@ -1,0 +1,3 @@
+Employee Data Privacy
+
+Support staff should access employee information only when necessary to resolve an approved ticket. Access must be limited to the minimum required. Sensitive employee data must not be copied into personal storage or shared with unauthorized parties.
