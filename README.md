@@ -173,6 +173,3 @@ requirements.txt       dependencies
 .env.example           example configuration (no real keys)
 ```
 
-## Screenshots
-
-*(Add screenshots of a successful answer, an unanswerable question, a blocked injection attempt and the evaluation tab here.)*
